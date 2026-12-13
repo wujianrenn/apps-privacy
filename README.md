@@ -20,6 +20,10 @@
 | 啡迹 | 隐私政策（English） | https://wujianrenn.github.io/apps-privacy/coffee/en.html |
 | 啡迹 | 支持（简体中文） | https://wujianrenn.github.io/apps-privacy/coffee/support.html |
 | 啡迹 | 支持（English） | https://wujianrenn.github.io/apps-privacy/coffee/support-en.html |
+| **阅迹 (YueJi)** | 隐私政策（简体中文） | https://wujianrenn.github.io/apps-privacy/yueji/ |
+| 阅迹 | 隐私政策（English） | https://wujianrenn.github.io/apps-privacy/yueji/en.html |
+| 阅迹 | 支持（简体中文） | https://wujianrenn.github.io/apps-privacy/yueji/support.html |
+| 阅迹 | 支持（English） | https://wujianrenn.github.io/apps-privacy/yueji/support-en.html |
 
 站点首页（应用列表）：https://wujianrenn.github.io/apps-privacy/
 
@@ -34,6 +38,8 @@ apps-privacy/
 │   ├── en.html
 │   ├── support.html
 │   └── support-en.html
+├── coffee/             # 啡迹
+├── yueji/              # 阅迹
 └── qiji/               # 栖记
     ├── index.html
     ├── en.html
